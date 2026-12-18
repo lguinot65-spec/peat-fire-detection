@@ -2,7 +2,7 @@ import numpy as np
 from PIL import Image
 import matplotlib.pyplot as plt
 
-path = "test.png"   # change to your file's name
+path = "test.png"   
 
 frame = np.array(Image.open(path).convert("L"))   # load the image as a NumPy array
 
