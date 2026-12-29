@@ -7,7 +7,7 @@ Do drone-dropped probes catch deep peat fires that thermal imaging alone misses,
 
 ## Status
 - Phase 1 is a simulation
-- inspect_frame.py loads an image as a grid of brightness values and counts the pixels above a threshold (tested on a screenshot so far)
+- inspect_frame.py loads an image as a grid of brightness values and counts the pixels above a threshold (tested on thermal drone images from Burke et al. 2019)
 - Next: run it on thermal images from the FLAME datasets
 
 ## How to run
